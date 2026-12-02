@@ -1,20 +1,35 @@
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-        int[]nums1copy = new int[m];
+        int[]result = new int[m+n];
 
-        for(int i=0;i<m;i++){
-            nums1copy[i]=nums1[i];
-        }
-        int p1=0;
-        int p2=0;
-        for(int p=0;p<m+n;p++){
-            if(p2>=n||(p1<m && nums1copy[p1]<nums2[p2])){
-                nums1[p] = nums1copy[p1];
-                p1++;
+        int index=0, a =0, b=0;
+
+        while(a!=m && b!=n){
+            if(nums1[a]<=nums2[b]){
+                result[index]=nums1[a];
+                a++;
+                
             }else{
-                nums1[p] = nums2[p2];
-                p2++;
+                result[index]=nums2[b];
+                b++;
+                
             }
+            index++;
+        }
+
+        while(a!=m){
+            result[index]=nums1[a];
+            a++;
+            index++;
+        }
+        while(b!=n){
+            result[index]=nums2[b];
+            b++;
+            index++;
+
+        }
+        for(int i=0;i<result.length;i++){
+            nums1[i]=result[i];
         }
     }
 }
