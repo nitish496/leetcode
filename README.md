@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nitish496/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/nitish496/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0509-fibonacci-number](https://github.com/nitish496/leetcode/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/nitish496/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/nitish496/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/nitish496/leetcode/tree/master/0189-rotate-array) |
+| [0509-fibonacci-number](https://github.com/nitish496/leetcode/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -134,4 +136,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/nitish496/leetcode/tree/master/0069-sqrtx) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/nitish496/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/nitish496/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
